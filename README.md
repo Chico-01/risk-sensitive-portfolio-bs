@@ -10,7 +10,8 @@ $$dX_t = \left(r + \pi_t(\mu - r) - \frac{1}{2}\pi_t^2\sigma^2\right)dt + \pi_t\
 
 Over a finite horizon $T > 0$, we maximize the risk-sensitive certainty-equivalent criterion parameterized by $\theta < 1$:
 
-$$J(t, x; \pi) = \frac{1}{\theta}\ln \mathbb{E}_{t,x}\!\left[e^{\theta X_T}\right] = \mathbb{E}_{t,x}[X_T] + \frac{\theta}{2}\operatorname{Var}_{t,x}(X_T) + O(\theta^2)$$
+$$J(t, x; \pi) = \frac{1}{\theta}\ln \mathbb{E}_{t,x}\left[e^{\theta X_T}\right] = \mathbb{E}_{t,x}[X_T] + \frac{\theta}{2}\mathrm{Var}_{t,x}(X_T) + O(\theta^2)$$
+
 
 - **$\theta < 0$ (Risk-Averse):** penalizes log-wealth variance and left-tail crashes ($\pi^* < \pi_{\text{Kelly}}$).
 - **$\theta \to 0$ (Kelly / Log-Utility):** maximizes expected compound log-growth $\mathbb{E}[\ln V_T]$.
