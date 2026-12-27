@@ -64,12 +64,17 @@ python -m venv .venv
 
 ### 2. Activate Environment & Install Dependencies
 
-```powershell
-# Windows PowerShell:
-.\.venv\Scripts\Activate.ps1
-# macOS / Linux:
-# source .venv/bin/activate
 
+#### Windows Powershell:
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+#### macOS/Linus:
+```macOS
+source .venv/bin/activate
+```
+#### Installing dependencies:
+```
 pip install -r requirements.txt
 ```
 
